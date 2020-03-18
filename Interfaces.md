@@ -1,4 +1,4 @@
-# There are three interfaces defined in the library. They are in the namespace MemoryInteraction.Interfaces.
+### There are three interfaces defined in the library. They are in the namespace MemoryInteraction.Interfaces.
 
 ## ISimpleMemory
 This interface contains two methods for reading and writing an array of bytes. 
