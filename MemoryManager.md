@@ -1,4 +1,5 @@
 ## The main class for working with the memory of a specific process. 
+### I believe that addresses should be designated with IntPtr type, so all methods where you need to pass the address are of IntPtr type, please do not kill me for this)))
 ### It has many methods described below.
 
 ## ReadBytes(IntPtr address, int size)
